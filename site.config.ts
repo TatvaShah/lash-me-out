@@ -17,7 +17,7 @@ export const site: SiteConfig = {
     headline: "Customized, seamless, long lasting lash sets",
     subhead: "Lash Me Out is a Mississauga lash artist and educator, 5 minutes from Square One Mall, offering customized wet, wispy and volume sets. The bio lists 7 years of experience and certified lash and PMU artist. Book through the booking page.",
     images: [
-      { src: "/images/post-5.jpg", alt: "A client with a lash set and styled hair, posted by Lash Me Out", width: 1080, height: 1439 },
+      { src: "/images/post-7.jpg", alt: "A close up of a volume lash set posted by Lash Me Out", width: 640, height: 640 },
       { src: "/images/post-6.jpg", alt: "A client with a wispy lash set posted by Lash Me Out", width: 640, height: 1136 },
       { src: "/images/post-4.jpg", alt: "A client with a wispy volume lash set posted by Lash Me Out", width: 720, height: 1280 },
     ],
@@ -37,7 +37,7 @@ export const site: SiteConfig = {
       "Lash Me Out is a Mississauga lash artist and educator. The bio says each set is customized, seamless and long lasting, lists 7 years of experience, and lists certified lash and PMU artist. It places the studio 5 minutes from Square One Mall.",
       "A posted wet set used lengths of 9 to 13mm with a D curl and an open eye map. Clients book by set type, for example under Wet Set, Light Volume Full Set or Volume Full Set.",
     ],
-    image: { src: "/images/post-5.jpg", alt: "A client with a lash set and styled hair, posted by Lash Me Out", width: 1080, height: 1439 },
+    image: { src: "/images/post-7.jpg", alt: "A close up of a volume lash set posted by Lash Me Out", width: 640, height: 640 },
   },
 
   menu: {
@@ -63,7 +63,6 @@ export const site: SiteConfig = {
   gallery: {
     title: "Recent sets",
     items: [
-      { src: "/images/post-5.jpg", width: 1080, height: 1439, alt: "A client with a lash set and styled hair, posted by Lash Me Out", caption: "Old Hollywood glam", href: "https://www.instagram.com/p/DT3hcPej1lf/" },
       { src: "/images/post-6.jpg", width: 640, height: 1136, alt: "A client with a wispy lash set posted by Lash Me Out", caption: "The perfect wispy set", href: "https://www.instagram.com/reel/DTylfAij7EO/" },
       { src: "/images/post-4.jpg", width: 720, height: 1280, alt: "A client with a wispy volume lash set posted by Lash Me Out", caption: "A wispy volume set", href: "https://www.instagram.com/reel/DUCUikcDPou/" },
       { src: "/images/post-7.jpg", width: 640, height: 640, alt: "A close up of a volume lash set posted by Lash Me Out", caption: "A volume full set", href: "https://www.instagram.com/p/DToJKCwjZdv/" },
