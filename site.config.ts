@@ -12,6 +12,9 @@ export const site: SiteConfig = {
     preset: "salon-chic",
   },
 
+  logo: "/images/logo.jpg",
+  showNameWithLogo: true,
+
   hero: {
     eyebrow: "Lashes in Mississauga",
     headline: "Customized, seamless, long lasting lash sets",

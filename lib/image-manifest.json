@@ -1,4 +1,15 @@
 {
+ "/images/logo.jpg": {
+  "w": 150,
+  "h": 150,
+  "widths": [
+   96,
+   128,
+   150
+  ],
+  "base": "/images/_opt/logo.06ecb8bf74",
+  "stamp": "06ecb8bf74"
+ },
  "/images/og-photo.jpg": {
   "w": 480,
   "h": 630,
